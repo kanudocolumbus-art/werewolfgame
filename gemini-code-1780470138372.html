@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Werewolf: The Night Approaches</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: #e0e0e0;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+
+        .container {
+            background-color: #1e1e1e;
+            padding: 40px;
+            border-radius: 10px;
+            border: 2px solid #555;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+            max-width: 500px;
+        }
+
+        h1 {
+            color: #d32f2f;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            color: #aaa;
+        }
+
+        button {
+            background-color: #d32f2f;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+            text-transform: uppercase;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #b71c1c;
+        }
+
+        #message {
+            display: none;
+            margin-top: 25px;
+            font-size: 1.5rem;
+            color: #ffeb3b;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Werewolf</h1>
+        <p id="description">The village goes to sleep. Will you survive the night? Click below to find out your role.</p>
+        
+        <button id="startButton">Start Game</button>
+
+        <div id="message"></div>
+    </div>
+
+    <script>
+        const startButton = document.getElementById('startButton');
+        const messageDiv = document.getElementById('message');
+        const description = document.getElementById('description');
+
+        startButton.addEventListener('click', function() {
+            // Hide the button and description
+            startButton.style.display = 'none';
+            description.style.display = 'none';
+            
+            // Show the prank message
+            messageDiv.style.display = 'block';
+            messageDiv.textContent = "Ur a retard 🐺";
+        });
+    </script>
+
+</body>
+</html>
